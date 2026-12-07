@@ -10,8 +10,7 @@ Analyst role.
 This certificate is my structured entry point into cybersecurity, covering 
 the foundational knowledge expected from an entry-level SOC Analyst: 
 security frameworks, network fundamentals, Linux, SQL, and incident 
-detection and response. Each folder here documents a course project along 
-with my own notes on what I learned, not just the completed exercise.
+detection and response.
 
 ## Course Projects
 
@@ -23,11 +22,7 @@ with my own notes on what I learned, not just the completed exercise.
 
 ## Structure
 
-Each course project is isolated in its own folder, containing:
-
 - `exercises/` — completed labs, queries, or scripts from the course
-- `README.md` — overview of that specific project/module
-
 
 ## Disclaimer
 
