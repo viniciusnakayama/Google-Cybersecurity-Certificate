@@ -17,7 +17,7 @@ with my own notes on what I learned, not just the completed exercise.
 
 ## Environment
 
-- OS: Ubuntu (26.04)
+- OS: EndeavourOS
 - Tools used throughout the course: Linux command line, SQL, Python (basics), 
   security frameworks (NIST, CIA Triad)
 
