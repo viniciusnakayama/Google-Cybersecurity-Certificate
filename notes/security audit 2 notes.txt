@@ -1,0 +1,38 @@
+The remaining elements are completing a controls assessment, assessing compliance, and communicating results. Before completing these
+last three elements, you'll need to review the scope and goals, as well as the risk assessment, and ask yourself some questions.
+
+Audit questions
+-What is the audit meant to achieve?
+-Which assets are most at risks?
+-Are current controls sufficient to protect those assets?
+-If not, what controls and compliance regulations need to be implemented?
+
+Considering questions like these can support your ability to complete the next element: a controls assessment.
+
+A controls assessment involves closely reviewing an organization's existing assets, then evaluating potential risks to those assets,
+to ensure internal controls and processes are efective. To do this, entry-level analysts might be tasked with classifying controls 
+into the following categories: 
+-Administrative controls
+-Technical controls
+-Physical controls
+
+Administrative controls are related to the human component of cybersecurity. They include policies and procedures that define how an
+organization manages data, such as the implementation of password policies.
+
+Technical controls are hardware and software solutions used to protect assets, such as the use of intrusion detection systems, or
+IDS's, and encrpytion.
+
+Physical controls refer to measures put in place to prevent physical acess to protected assets, such as surveillance cameras and 
+locks.
+
+The next element is determining whether or not the organization is adhering to necessary compliance regulations. As a reminder, 
+compliance regulations are laws that organizations must follow to ensure private data remains secure.
+
+In this example, the organization conducts business in the European Union and accepts credit card payments. So they need to adhere
+to the GDPR and Payment Card Industry Data Security Standard, or PCI DSS.
+
+The final common element of an internal security audit is communication. Once the internal security audit is complete, results and
+recommendations need to be communicated to stakeholders. In general, this type of communication summarizes the scope and goals of 
+the audit. Then, it lists existing risks and notes how quickly those risks need to be addressed. Additionally, it identifies 
+compliance regulations the organization needs to adhere to and provides recommendations for improving the organization's security
+posture. Internal audits are a great way to identify gaps within an organization

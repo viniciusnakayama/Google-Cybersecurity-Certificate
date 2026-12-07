@@ -1,0 +1,32 @@
+As an entry-level security analyst, one of your many roles will be to handle an organization's digital and physical assets. As
+a reminder, an asset is an item perceived as having value to an organization. During their lifespan, organizations acquire all types of
+assets, including physical office spaces, computers, customers'PII, intellectual property, such as patents or copyrighted data, and so
+much more. Unfortunately, organizations operate in a environment that presents multiple security threats, risks and vulnerabilities to 
+their assets. 
+
+Examples of threats:
+
+SOCIAL ENGINEERING- A manipulation technique that exploits human error to gain private information, access, or valuables. Malicius links
+in email messages that look like they're from legitimate companies or people is one method of social engineering known as phishing (
+technique that is used to acquire sensitive data, such as user names, passwords, or banking information).
+
+Risks are different from threats.
+
+RISK- Anything that can impact the confidentiality, integrity, or availability of an asset. Risk is the likelihood of a threat occuring.
+An example of risk to an org might be the lack of backup protocols for making sure its stored information can be recovered in the event
+of an accident or security incident. Organizations tend to rate risks at different levels: low, medium, and high, depending on possible
+threats and the value of an asset.
+
+Low risk assets are information that if leaked doesn't properly compromise the company's integrity or finances, medium risk assets
+are information that if leaked may affect the organization's stock value and high risk assets are the ones protected by the law/
+regulations, like SPII.
+
+VULNERABILITY- Weakness that can be exploited by a threat. Both a vulnerability and a threat must be present for there to be a risk. 
+Examples of vulnerability include: an outdated firewall, software, or application; weak passwords; or unprotected confidential data.
+People can also be considered a vulnerability, because their actions can significantly affect an organization's internal network. 
+Maintaing security must be a united effort. Entry level analysts need to edcuate and empower people to be more security conscious. For
+an example, educating people on how to identify an phishing email is a great starting point, using access cards to grant employee access
+to physical spaces while restricting outside visitors is another good security measure.
+
+Organizations must continually improve their efforts when it comes to identifying and mitigating vulnerabilities to minimize threats and 
+risks.

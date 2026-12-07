@@ -1,0 +1,29 @@
+In the video, there will be discussed two of the National Institute of Standards and Technology, or NIST's frameworks that can support
+ongoing security efforts for all types of organizations, including for profit and nonprofit businesses, as well as government agencies.
+While NIST is a US based organization, the guidance it provides can help analysts all over the world understand how to implement essential
+cybersecurity practices. One NIST framework that will be discussed throughout the program is the NIST Cybersecurity Framework, or CSF.
+
+NIST Cybersecurity Framework (CSF)
+A voluntary framework that consists of standards, guidelines, and best practices to manage cybersecurity risk. This framework is widely
+respected and essential for maintaining security regardless of the organization you work for. In the latest CSF, version, 2.0, a new 
+'Govern' function has been added, emphasizing the importance of strong cybersecurity governance. The CSF now consist of six important core
+functions: Govern, Identity, Protect, Detect, Respond, and Recover.
+
+Imagine that one morning you receive a high-risk notification that a workstation has been compromised. You identify the workstation, and
+discover that there's unknown device plugged into it. You block the unknown device remotely to stop any potential threat and protect the
+organization. Then, you remove the infected workstation to prevent the spread of the damage and use tools to detect any additional threat
+actor behavior and identify the unknown device. You respond by investigating the incident to determine who used the unknown device, how
+the threat occurred, what was affected, and where the attack originated. In this case, you discover that an employee was charging their 
+infected phone using a USB port on their work laptop. Finally, you do your best to recover any files or data that were affected and
+correct any damage the threat caused to the workstation itself.
+
+As demonstrated by the previous example, the core functions of the NIST CSF provide specific guidance and direction for security 
+professionals. This framework is used to develop plans to handle an incident appropriately and quickly lower risk, protect an organization
+against a threat, and mitigate any potential vulnerabilities. The NIST CSF also expands into the protection of the United States federal
+government with NIST special publication, or SP 800-53.
+
+NIST S.P. 800-53
+
+A unified framework for protecting the security of information systems within the federal government, including the systems provided by
+private companies for federal government use. The security controls provided by this framework are used to maintain the CIA triad for 
+those systems used by the government

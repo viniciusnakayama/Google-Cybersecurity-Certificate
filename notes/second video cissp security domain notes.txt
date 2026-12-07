@@ -1,0 +1,86 @@
+The second video of the eight cissp security domain cover the last 4 domains: Identity and Access Management, Security Assessment and 
+Testing, Security Operations and Software Development Security.
+
+
+5.Identity and Access Management
+This domain focuses on access and authorization to keep data secure, by making sure users follow established policies to control and 
+manage assets. Different from when we mentioned it shortly on the second domain (asset security), Identity and Access Management is 
+specifically focused on the correct procedure to this practice. As an entry-level analyst, it's essential to keep an organization's
+systems and data as secure as possible by ensuring user access is limited to what employees need. Basically, the goal of IAM is to reduce
+the overall risk to systems and data.
+
+For example:
+If everyone at a company is using the same administrator login, there is no way to track who has access to what data. In the event of a
+breach, separating valid user activity from the threat actor would be impossible.
+
+There are four main components of IAM:
+
+-Identification (when a user verifies who they are by providing a user name, an access card, or biometric data such as a fingerprint)
+
+-Authentication (verification process to prove a person's identity, such as entering a password or PIN).
+
+-Authorization (takes place after a user's identity has been confirmed and relates to their level of access, which depends on the role
+in the organization)
+
+-Accountability (refers to monitoring and recording user actions, like login attempts, to prove systems and data are used properly)
+
+Summing domain 5 up- The Identity and Access management domains basically focuses on reducing the overall risk to systems and data by
+ensuring each employee has limited access to the company data, according to their role and consequently, their needs. This practice
+is common on organizations with strong security postures because it keeps track of who has access to what data. In the event of a breach,
+separating valid user activity from the threat actors is easy. This domain has 4 main components too: Identification (when the user 
+verifies who he is with a user name, access card, or biometic data), Authentication (verification process to prove this user is who
+he says he is by entering a password or PIN), Authorization (taking place after the user's identity is confirmed and related to their
+level of access, depending on their role on the organization), and finally, Accountability (refers to monitoring the user's actions,
+like login attempts, to prove systems and data are used properly).
+
+
+6.Security Assessment and Testing
+This domain is focused on conducting security control testing, collecting and analyzing data, and conducting security audits to monitor
+for risks, threats, and vulnerabilities. Security control testing can help an organization identify new and better ways to mitigate 
+threats, risks, and vulnerabilities. This involves examining organizational goals and objectives, and evaluating if the controls being
+used actually achieve those goals. Collecting and analyzing security data regularly also helps prevent threats and risks to the 
+organization. Analysts might use security control testing evaluations and security assessment reports to improve existing controls or
+implement new controls.
+
+For example:
+Implementing a new control could be requiring the use of multi-factor authentication to better protect the organization from potential
+threats and risks.
+
+Summing domain 6 up- The Security Assessment and Testing domain mainly focuses on conducting security control testing, collecting and 
+analyzing data, and conducting security audits to monitor for risks, threats, and vulnerabilities. It is very similar (if not almost the
+same thing) as the role of a pentester, that tests an organization's security by penetrating onto its systems to evaluate whether it needs
+more protection or not. With the final goal of implementing new controls to better the security if needed.
+
+
+7.Security Operations
+This domain is focused on conducting investigations and implementing preventative measures. Investigations begin once a security incident
+has been identified. This process require a heightened sense of urgency in order to minimize potential risks to the organization. If 
+there is an active attack, mitigating the attack and preventing it from escalating further is essential for ensuring that private 
+information is protected from threat actors. Once the threat has been neutralized, the collection of digital and physical evidence to
+conduct a forensic investigation will begin. A digital forensic investigation must take place to identify when, how, and why the breach
+occurred. This helps security teams determine areas for improvement and preventative measures that can be taken to mitigate future attacks.
+
+Summing domain 7 up- The Security Operations domain is mainly focused on mitigating the risks of a current threat for the organization,
+doing whatever they can as fast as they can from stopping it from escalating after they identified it, and after making sure it was 
+neutrallized, the collection fo digital and physical evidence to conduct a forensic investigation will begin. A digital forensic 
+investigation must take place to identify when, how and why the breach occured. This helps security teams determine areas for improvement
+and preventative measures that can be taken to mitigate future attacks, so that they will never happen again.
+
+
+8.Software Development Security
+This domain focuses on using secure coding practices. Secure codiung practices are recommended guidelines that are used to create secure
+applications and services. The software development lifecycle is an efficient process used by teams to quickly build software products
+and features. In this process, security is an additional step. By ensuring that each phase of the software development lifecycle 
+undergoes security reviews, security can be fully integreated into the software product.
+
+For example:
+Performing a secure design review during the design phase, secure code reviews during the development and testing phases, and penetration
+testing during the deployment and implementation phase ensures that security is embedded into the software product at every step.
+
+This keeps software secure and sensitive data protected, and mitigates unncessary risk to an organzation.
+
+Summing domain 8 up- The Software Development Security domain is mainly focused on the practice of constant security reviews on software
+design (often associated with the secure design practice by itself), ensuring that each step of the development process of an software 
+product or application is safe from possible threat actors or data breaches as mentioned early. This can be done with a secure design
+review during the design phase, secure code rwviews during the development and testing phases, and penetration testing during the deploy
+and implementation phases ensures that security is embedded into the software product at every step.

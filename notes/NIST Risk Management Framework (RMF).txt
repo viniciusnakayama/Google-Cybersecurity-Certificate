@@ -1,0 +1,51 @@
+The National Institute of Standards and Technology, NIST, provides many frameworks that are used by security professionals to manage 
+risks, threats, and vulnerabilities. The video will focus on NIST's Risk Management Framework or RMF. 
+
+As an entry level analyst, you may not engage in all of these steps, but it's important to be familiar with this framework. Having a solid
+foundational understanding of how to mitigate and manage risks can set yourself apart from other candidates as you begin your job search
+in the field of security.
+
+There are seven steps in the RMF:
+
+-Prepare
+-Categorize
+-Select 
+-Implement
+-Assess
+-Authorize
+-Monitor
+
+RMF Step 1: Prepare
+Activities that are necessary to manage security and privacy risks before a breach occurs. Like monitoring risks and identifying controls
+that can be used to reduce those risks.
+
+RMF Step 2: Categorize
+Used to develop risk management processes and tasks. Security professionals then use those processes and develop tasks by thinking about
+how the confidentiality, integrity, and availability of systems and information can be impacted by risk. As an entry-level analyst, you'll
+need to be able to understand how to follow the processes established by your organization to reduce risks to critical assets, such as
+private customer information.
+
+RMF Step 3: Select
+Choose, customize, and capture documentation of the controls that protect an organization. An example of the select step would be keeping
+a playbook up-to-date or helping to manage other documentation that allows you and your team to address issues more efficiently.
+
+RMF Step 4: Implement
+Implement security and privacy plans for the organization. Having good plans in place is essential for minimizing the impact of ongoing
+security risks. For example, if you notice a pattern of employees constantly needing password resets, implementing a change to password
+requirements may help solve this issue.
+
+RMF Step 5: Assess
+Determine if established controls are implemented correctly. An organization always wants to operate as efficiently as possible. So it's
+essential to take the time to analyze whether the implemented protocols, procedures, and controls that are in place are meeting 
+organizational needs. During this step, analysts identify potential weaknesses and determine whether the organization's tools, procedures,
+controls, and protocols should be changed to better manage potential risks.
+
+RMF Step 6: Authorize
+Being accountable for the security and privacy risks that may exist in an organization. As an analyst, the authorization step could
+involve generating reports, developing plans of action, and establishing project milestones that are aligned to your organization's 
+security goals.
+
+RMF Step 7: Monitor
+Be aware of how systems are operating. Assessing and maintaining technical operations are tasks that analysts complete daily. Part of
+maintaing a low level risk for an organization is knowing how the current systems support the organization's security goals. If the 
+systems in place don't meet those goals, changes may be needed.

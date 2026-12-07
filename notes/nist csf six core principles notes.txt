@@ -1,0 +1,44 @@
+The govern function emphasizes the importance of strong cybersecurity governance accross all levels of the organization. It's about
+establishing and maintaining the structures and processes needed to effectively manage cybersecurity risk. This includes things like 
+setting clear cybersecurity objectives, ensuring leadership commitment, developing and implementing a comprehensive risk management 
+strategy, and continuously improving cybersecurity performance.
+
+Other than that, the NIST CSF focuses on five core functions: identify, protect, detect, respond, and recover.
+
+These core functions help organizations manage cybersecurity risks, implement risk management strategies, and learn from previous 
+mistakes. Basically, when it comes to security operations, NIST CSF functions are key for making sure an organization is protected against
+potential threats, risks, and vulnerabilities. Let's take a look on how each function can be used to improve an organization's security:
+
+IDENTIFY
+
+The management of cybersecurity risk and its effect on an organization's people and assets. For example, as a security analyst, you may be
+asked to monitor systems and devices in your organization's internal network to identify potential security issues.
+
+PROTECT
+
+The strategy used to protect an organization through the implementation of policies, procedures, training, and tools that help mitigate
+cybersecurity threats. For example, as a security analyst, you and your team might encounter new and unfamiliar threats and attacks.
+For this reason, studying historical data and making improvements to policies and procedures is essential
+
+DETECT
+Identifying security incidents and improving monitoring capabilities to increase the speed and efficiency of detections. For example, as
+an anlyst, you might be asked to review a new security tool's setup to make sure its flagging low, medium, or high risk, and then alerting
+the security team about any potential threats or incidents
+
+RESPOND
+Making sure that the proper procedures are used to contain, neutralize, and analyze security incidents, and implement improvements to the
+security process. As an analyst, you could be working with a team to collect and organize data to document an incident and suggest 
+improvements to processes to prevent the incident from happening again.
+
+RECOVER
+The process of returning affected systems back to normal operation. For example, as an entry-level security analyst, you might work with
+your security team to restore systems, data, and assets, such as financial or legal files, that have been affected by an incident like a
+breach.
+
+Like dexter's code, the NIST CSF works in 5 steps from proactive to reactive measures. The identifying step is for keeping an eye and 
+alertness on your local organization's network for example, checking if there is no weird activity. The protect step is having an before
+hand plan in case a security incident happens, assuring the right procedures are done. The detect step is identifying correctly when an
+security incident is happening, checking if the system flags low, medium or high risk and alerting the team about it. The respond incident
+is finally applying the procedures as planned on the protect step with already previously thought strategies. The recover step finally, is
+for recovering as much data as possible and disinfecting devices/workstations possibly affected by the incident, recovering both data and
+equipment back to quo status.
