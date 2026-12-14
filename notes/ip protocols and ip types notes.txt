@@ -1,0 +1,59 @@
+How IP addresses are used to communicate over a network.
+
+Internet Protocol (IP) address
+
+A unique string of characters that identifies the location of a device on the internet.
+
+Each device on the internet has a unique IP address, just like every house on a street has its own mailing address.
+
+There are two types of IP addresses: IP version 4 (IPv4), and IP version 6, or IPv6:
+
+IPv4-
+
+Example of an IPv4: 19.117.63.126 (IP version 4 )
+
+IPv4 addresses are written as four, 1, 2 or 3-digit numbers separated by a decimal point. In the early days of the internet, IP
+addresses were all IPv4. But as the use of the internet grew, all the IPv4 addresses started to get used up, so IPv6 was developed.
+
+
+IPv6-
+
+IPv6 addresses are made up of 32 characters.
+
+Example: 684D:1111:222:3333:4444:5555:6:77 (IP version 6)
+
+The length of the IPv6 address will allow for more devices to be connected to the internet without running out of addresses as
+quickly as IPv4. IPv6 packets are simpler than IPv4 ones too (only introducing flow label field, where the flow lable identifies
+a packet as requiring special handling by other IPv6 routers). There are some important security differences between IPv4 and IPv6
+.IPv6 offers more efficient routing and eliminates private address collisions that can occur on IPv4 when two devices on the same
+network are attempting to use the same address.
+
+
+IP addresses can be either public or private. Your internet service provider assigns a public IP address that is connected to your
+geographical location. When network communications goes out from your device on the internet, they all have the same public-facing
+address. Just like all the roommates in one home share the same mailing address, all the devices on a network share the same public-
+facing IP address. Private IP addresses are only seen by other devices on the same local network. This means that all the devices on
+your home network can communicate with each other using unique IP addresses that the rest of the internet can't see.
+
+Another kind of address used in network communications is called a MAC address.
+
+MAC address:
+
+A unique alphanumeric identifier that is assigned to each physical device on a network. When a switch receives a data packet, it
+reads the MAC address of the destination device and maps it to a port. It then keeps this information in a MAC address table. Think
+of the MAC address table like an address book that the switch uses to direct data packets to the appropriate device.
+
+
+Although IP address that are used in internet for you to access services and websites, its location for your exact address isn't 
+really accurate fortunately, it generally only leads to your approximate geographical location (like city/state)and your ISP. 
+Analyzing the different fields in an IP data packet can be used to find out important security information about the packet. Some
+examples, of security-related information found in IP address packets are: where the packet is coming from, where it's going, and
+which protocol it's using. Understanding the data in an IP packet will allow you to make critical decisions about the security 
+implications of packets that you inspect.
+
+TCP- protocol for streaming data between devices
+
+IP- protocol for addressing data packets to send between these devices.
+
+Together, these two form the TCP/IP protocol, a framework largely used on the internet for communication.
+

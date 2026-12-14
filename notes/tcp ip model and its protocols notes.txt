@@ -1,0 +1,88 @@
+Communication protocols and devices used to communicate with each other accross the internet. Called the TCP/IP model.
+
+TCP/IP stand for Transmission Control Protocol and Internet Protocol. TCP/IP is the standard model used for network communication.
+Let's take a closer look at this model by defining TCP and IP separately.
+
+Transmission Control Protocol (TCP)
+
+An internet communication protocol that allows two devices to form a connection and stream data. The protocol includes a set of 
+instructions to organize data, so it can be sent across a network. It also establishes a connection between two devices and makes 
+sure that packets reach their appropriate destination.
+
+
+Internet Protocol (IP)
+
+A set of standards used for routing and addressing data packets as they travel between devices on a network. Included in the Internet
+Prtocol (IP) is the IP address that functions as an address for each private network. You'll learn more about IP addresses a bit 
+later. When data packets are sent and received across a network, they are assigned a port.
+
+
+Port:
+
+A software-based location that organizes the sending and receiving of data between devices on a network. Ports divide network traffic
+into segments based on the service they will perform between two devices. The computers sending and receiving these data segments 
+know how to prioritize and process these segments based on their port number. This is like sending a letter to a friend who lives in
+an apartment building. The mail delivery person not only knows how to find the building, but they also know exactly where to go in 
+the building to find the apartment number where your friend lives. 
+
+Data packets include instructions that tell the receiving device what to do with the information. These instructions come in the form
+of a port number. Port numbers allow computers to split the network traffic and proritize the operations they will perform with the
+data.
+
+Common port numbers:
+
+-Port 25 for emails
+
+-Port 443 used for secure internetr communications
+
+-Port 20 used for large file transfers.
+
+
+The TCP/IP model is a framework used to visualize how data is organized and transmitted across the network. The TCP/IP model has four
+layers:
+
+1. Network access layer
+2. Internet layer
+3. Transport layer
+4. Application layer
+
+Knowing how the TCP/IP model organizes network activity allows security professionals to monitor and secure against risks. 
+
+
+1- Network access layer
+
+Deals with creation of data packets and their transmission across a network. This includes hardware devices connected to physical
+cables and switches that direct data to its destination. Uses ethernet and wireless LAN as its protocol. ARP protocol to identify
+MAC adressess is also in this layer.
+
+2- Internet layer
+
+The internet layer is where IP addresses are attached to data packets to indicate the location of the sender and receiver. The 
+internet layer also focuses on how networks connect to each other. For example, data packets containing information that determine
+whether they will stay on the LAN or will be sent to a remote network, like the internet. Uses IP (V4, V6) as its protocols. While
+the IP sends data packets to the correct destination and relies on the transmission control protocol/user datagram protocol (tcp/udp)
+to deliver them to the corresponding service, retransmiting any data that is lost or corrupt, icmp (internet controll message 
+protocol) shares error information and status updates of data packets. This is useful for detecting and troubleshooting network 
+errors. The icmp reports information about packets that were dropped or that disappeared in transit, issues with network connectivity
+, and packets redirected to other routers.
+
+3-Transport layer
+
+Includes protocols to control the flow of traffic across a network. These protocols permit or deny communication with other devices
+and include information about the status of the connection. Activities at this layer include error control, which ensures data is
+flowing smoothly across the network. Uses TCP and UDP as its protocols.
+
+4- Application layer
+
+Protocols determine how the data packets will interact with receiving devices. Functions that are organized at applications layer
+include file transfers and email services. Uses HTTP, TLS and DNS as its protocols.
+
+UDP (User Datagram Protocol)
+
+The User Datagram Protocol (UDP) is a connectionless protocol that does not establish a connection between devices before 
+transmissions. It is used by applications that are not concerened with the reliability of the transmission. Data sent over UDP is not
+tracked as extensively as data sent using TCP. Because UDP does not establish network connections, it is used mostly for perfomance
+sensitive applications that operate in real time, such as video streaming.
+
+Both the TCP/IP and OSI models are conceptual models that help network professionals visualize network processes and protocols in 
+regards to data transmission between two or more systems. The TCP/IP model contains four layers, and the OSI model contains seven.

@@ -1,0 +1,64 @@
+Companies have traditionally owned their network devices, and kept them in their own office buildings. But now, a lot of companies 
+are using third-party providers to manage their networks.
+
+Why?
+Well, this model helps companies save money while giving them access to more network resources. The growth of cloud computing is 
+helping many companies reduce costs and streamline (making a process, system or organization simpler and more efficient by cutting 
+out unnecessary steps or parts.) their network operations.
+
+Cloud computing
+
+The practice of using remote servers, applications, and network services that are hosted on the internet instead of on local physical
+devices.
+
+Cloud providers offer an alternative to traditional on-premise networks, and allow organizations to have the benefits of the 
+traditional network without storing the devices and managing the network on their own.
+
+
+Cloud network
+
+A collection of servers or computers that stores resources and data in remote data centers that can be accessed via the internet.
+Because companies don't house the servers at their physical location, these servers are reffered to as being "in the cloud". 
+Traditional network host web servers from a business in its physical location. However, cloud networks are different from 
+traditional network because they use remote servers, which allow online services and web applications to be used from any 
+geographical location. Cloud security will become increasingly more relevant to many security professionals as more organizations
+migrate to cloud services.
+
+
+Cloud services offer:
+
+-On-demand storage (only pay for the ammount you consume)
+-Processing power
+-Analytics (to monitor web traffic and sales)
+
+With the transition to cloud networking, you will witness an overlap of identity-based security on top of the more traditional 
+network-based solutions. This meant that your focus needs to on verifying both where the traffic is coming from and the identity that
+is coming with it.
+
+On-premise: physical location and devices generally, you may pay for certain capacity with no guarantee that it will be just enough,
+more, or less than you will need in the future without additional cost that may surpass the exact amount of what you will need.
+
+On-demand: data stored in large data centers and generally by cloud computing and networks by a cloud service provider (CSP). You
+only pay exactly for how much you decide to use of storage.
+
+Cloud Service Providers can provide three main categories of services:
+
+Software as a service (SaaS)- refers to software operated suites operated by the CSP that a company can use remotely without hosting
+the software.
+
+Infrastrucutre as a service (IaaS)- refers to use of virtual computer components offered by the CSP. These include virtual containers
+and storage that are configured remotely through the CSP's API or web console. Cloud-compute and storage services can be used to 
+operate existing applications and other technology workloads without significant modifications. Existing applications can be modified
+to take advantage of availability, performance, and security features that are unique to cloud service providers.
+
+Platform as a service (PaaS)- refers to tools that application developers can use to design custom applications for their company.
+Custom applications are designed and accessed in the cloud and used for a company's specific business needs. 
+
+IaaS is physical data center-servers, networking, storage. PaaS is physical data center-database management and development tools. 
+And, SaaS is physical data center-cloud-hosted applications.
+
+Hybrid cloud environments
+
+When organizations use a CSP's services in addition to their on-premise computers, networks, and storage, it is referred to as a 
+hybrid cloud environment. When organizations use more than one CSP, it is called a multi-cloud environment. The vast majority of
+organizations use hybrid cloud environments to reduce costs and maintain control over network resources.

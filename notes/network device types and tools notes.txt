@@ -1,0 +1,69 @@
+Common devices that make up a network:
+
+HUB-
+A network device that broadcasts information to every device on the network. Think of a hub like a radio tower that broadcasts a 
+signal to any radio tuned to the correct frequency. From a security perspective, this makes hubs vulnerable to eavesdropping (
+also called sniffing or snooping, happens when an attacker secretly intercepts data travelling between devices over a network or 
+communication channel, working best when connections are unencrypted, poorly secured, or open-like public WIFI or HTTP websites).
+
+SWITCH-
+A device that makes connections between specific devices on a network by sending and receiving data between them. A switch is more
+intelligent than a hub. It only passes data to the intended destination. This make switches more secure than hubs, and enables them
+to control the flow or traffic and improve network performance. Switches maintain a MAC address table that matches MAC addresses of
+devices on the network to port numbers on the switch (like mac address 00:1A:2B:3C:4D:5E is linked to port 1 on the switch) and 
+forwards incoming data packets according to the destination MAC address. Switches are a part of the data link layer in the TCP/IP
+model. Overall, switches improve performance and security.
+
+ROUTER-
+A network device that connects multiple networks together. For example, if a computer in one network wants to send information to a
+tablet on another network, then the information will be transferred as follows: First, the information travels from the computer to
+the router. Then, the router reads the destination address, and forwards the data to the intended network's router. Finally, the
+receiving router directs that information to the tablet. The IP address of the destination network is contained in the IP header
+(control block at the very front of an IP packet that tells networks where the data is going and how to handle it). The router reads
+the IP header information and forwards the packet to the next router on the path to the destination. This continues until the packet
+reaches the destination network. Routers can also include a firewall feature that allows or blocks incoming traffic based on 
+information in the transmission.
+
+MODEM-
+A device that connects your router to the internet and brings internet access to the LAN. For example, if a computer from one network
+wants to send information to a device on a network in a different geographic location, it would be transferred as follows: The 
+computer would send information to the router, and the router would then transfer the information through the modem to the internet.
+The intended recipient's modem receives the information, and transfers it to the router. Finally, the recipient's router forwards 
+that information to the destination device. Modems usually connect to your home or office with an Internet Service Provider (ISP).
+ISPs provide internet connectivity via telephone lines, coaxial cables, or fiber optic cables. Modems receive transmissions or
+digital signals from the internet and convert them into a digital format compatible with the physical connection provided by your
+ISP. Enterprise networks used by large organizations to connect their users and devices often use other broadband technologies to
+handle high-volume traffic, instead of using a modem.
+
+Network tools such as hubs, switches, routers and modems are physical devices. However, many functions performed by these physical
+devices can be completed by virtualization tools.
+
+VIRTUALIZATION TOOLS-
+Pieces of software that perform network operations. Virtualization tools carry out operations that would normally be completed by a
+hub, switch, router, or modem, and they are offered by Cloud service providers. These tools provide opportunities for cost savings
+and scalability
+
+Network devices maintain information and services for users of a network. These devices connect wired and wireless connections. After
+establishing a connection to the network, the devices send data packets. The data packets provide information about the source and 
+the destination of the data. This is how the information is sent and received via different devices on a network. 
+
+FIREWALL-
+Security device that monitors incoming and outgoing traffic on your network. It is like your first line of defense. Firewalls can 
+also restrict specific incoming and outgoing network traffic. The organization configures the security rules of the firewall. 
+Firewalls often reside between the secured and controlled internal network and the untrusted network resources outside the 
+organization, such as the internet. Firewalls are only one line of defense in the cybersecurity landscape.
+
+SERVERS-
+Servers provide information and services for devices like computers, smart home devices, and smartphones on the network. The devices
+that connect to a server are called clients (following the client-server model). Clients send requests to the server for information
+and services. The server performs the requests for the clients. Common examples include DNS servers that perform domain name lookups
+for internet sites, file servers that store and retrieve files from a databases, and corporate mail servers that organize mail for a
+company.
+
+WIRELESS ACCESS POINTS-
+A wireless access point sends and receives digital signals over radio waves creating a wireless network. Devices with wireless 
+adapters connect to the access point using Wi-Fi. Wi-Fi refers to a set of standards that are used by network devices to communicate
+wirelessly. Wireless access points and the devies connected to them use Wi-Fi protocols to send data through radio waves where they
+are sent to routers and switches and directed along the path to their final destination
+
+web service-modem-firewall(of this modem)-router-switch(optional device)-laptops, desktops, servers, etc.
