@@ -1,0 +1,37 @@
+Ip spoofing
+
+A network attack performed when an attacker changes the source IP of a data packet to impersonate an authorized system and gain
+access to a network. In this kind of attack, the hacker is pretending to be someone they are not so they can communicate over the
+network with the target computer and get past firewall rules that may prevent outside traffic. Some common IP spoofing attacks are
+on-path attacks, replay attacks, and smurf attacks.
+
+
+On path attack
+
+An attack where a malicious actor places themselves in the middle of an authorized connection and intercepts or alters the data in
+transit. On-path attackers gain access to the network and put themselves between two devices, like a web browser and a web server.
+Then they sniff the packet information to learn the IP and MAC addresses to devices that are communicating with each other. Afte
+they have this information, they can pretend to be either of these devices. 
+
+Replay attack
+
+A network attack performed when a malicious actor intercepts a data packet in transit and delays it or repeats it at another time.
+A delayed packet can cause connection issues between target computers, or a malicious actor may take a network transmission that 
+was sent by an authorized user and repeat it at a later time to impersonate the authorized user.
+
+Smurf attack
+
+A combination of a DDoS attack and an IP spoofing attack. It's a network attack performed when an attacker sniffs an authorized 
+user's IP address and floods it with packets. This overwhelms the target computer and can bring down a server or the entire network.
+
+
+Now that different kinds of IP spoofing were discussed, let's talk about how you can protect the network from this kind of attack.
+As you previously learned, encryption should always be implemented so that the data in your network transfers can't be read by
+malicious actors. Firewalls can be configured to protect against IP spoofing. IP spoofing makes it seem like the malicious actor is
+an authorized user by changing the sender's address of the data packet to match the target network's address. So if a firewall
+receives a data packet from the internet where the sender's IP address is the same as the private network, then the firewall will
+deny the transmission since all the devices with that IP should already be on the local network. 
+
+You can make sure that your firewalls configure correctly by creating a rule to reject all incoming traffic that has the same IP
+address as the local network.
+
