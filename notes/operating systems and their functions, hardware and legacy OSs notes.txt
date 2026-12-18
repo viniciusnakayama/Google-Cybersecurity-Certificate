@@ -1,0 +1,72 @@
+Devices like computers, smartphones, and tablets all have operating systems. If you've used a desktop or laptop computer, you may
+have used the Windows or MacOs operating systems. Smartphones and tablets run on mobile operating systems like Android and iOS.
+
+Another popular operating system is Linux. Linux is used in the security industry, and as a security professional, it's likely that
+you'll interact with the Linux OS. So what exactly is an operating system?
+
+Operating System
+
+The interface between the computer hardware and the user. The operating system, or the OS as it's commonly called, is responsible
+for making the computer run as efficiently as possible while also making it easy to use.
+
+Hardware may be another new term.
+
+Hardware
+
+The physical components of a computer. The OS interface that we now rely on every day is something that early computers didn't 
+have. In the 1950s the biggest challenge with early computers was the amount of time it took to run a computer program. At the 
+time, computers could not run multiple programs simultaneously. Instead, people had to wait for a program to finish running, 
+reset the computer, and load up the new program. Imagine having to turn your computer on and off every time you had to open a new
+application. It would take a long time to complete a simple task like sending an email. Since then, operating systems have evolved,
+and we no longer have to worry about wasting time in this way. Thanks to operating systems and their evolution, today's computers
+run efficiently. They run multiple applications at once, and they also access external devices like printers, keyboards, and mice.
+
+Another reason why operating systems are important is that they help humans and computers communicate with each other. Computers
+communicate in a language called binary, which consists of 0s and 1s. The OS provides an interface to bridge this communication
+gap between the user and the computer, allowing you to interact with the computer in complex ways.
+
+Operating systems are critical for the use of computers. Likewise, this involves securing files, data access, and user authentication
+to help protect and prevent against threats such as viruses, worms, and malware. Knowing how operating systems work is essential
+for completing different security related tasks. 
+
+For example, as a security analyst, you may be responsible for configuring and maintaining the security of a system by managing
+access. You may also be responsible for managing and configuring firewalls, setting security policies, enabling virus protection,
+and performing auditing, accounting, and logging to detect unusual behavior.
+
+
+Common operating systems:
+
+Windows and macOS-
+
+Windows and macOS are both common operating systems. The windows operating system was introduced in 1985, and macOS was introduced
+in 1984. Both operating systems are used in personal and enterprise computers.
+
+Windows is a closed-source operating system, which means the source code is not shared freely with the public. macOS is partially 
+open-source. It has some open-source components, such as macOS's kernela. macOS also has some closed-source components.
+
+Linux
+
+The first version of Linux was released in 1991, and other major releases followed in the early 1990s. Linux is a completely 
+open-source operating system, which means that anyone can access Linux and its source code. The open-source nature of Linux allows
+developers in the Linux community to collaborate.
+
+ChromeOS
+
+ChromeOS launched in 2011. It's partially open source and is derived from Chromium OS, which is completely open source. ChromeOS
+is frequently used in the education field.
+
+Android and iOS
+
+Android and iOS are both mobile operating systems. Unline the other operating systems mentioned, mobile operating systems are 
+typically used in mobile devices, such as phones, tablets, and watches. Android was introduced for public use in 2008, and iOS was
+introduced in 2007. Android is open source, and iOS is partially open source.
+
+Legacy operating systems
+
+A legacy operating system that is outdate but still being used. Some organizations continue to use legacy operating systems because
+software they rely on is not compatible with newer operating systems. This can be more common in industries that use a lot of
+equipment that requires embedded software- software that's placed inside components of the equipment (operating in strict 
+restrictions of memory, energy and usage).
+
+Legacy operating systems can be vulnerable to security issues because they're no longer suported or updated. This means that 
+legacy operating systems might be vulnerable to new threats.
