@@ -1,0 +1,94 @@
+Linux distributions
+
+Linux is a very customizable operating system. Unlike other operating systems, there are different versions available for you to use.
+
+Distributions
+
+Different versions of Linux.
+
+You might also hear them called distros or flavors of Linux. It's essential for you to understand the distribution that you're using
+so you know what tools and apps are available to you. For example, Debian is a distro that has different tools than the Ubuntu
+distribution. Let's use an analogy to describe Linux distributions. 
+
+Think of the OS as a vehicle. First, we'll start with its engine- that would be the kernel. Just as the engine makes a vehicle run,
+the kernel is the most important component of the Linux OS. Because the Linux kernel is open source, anyone can take the kernel and
+modify it to build a new distribution. This is comparable to a vehicle manufacturer taking an engine and creating different types
+of vehicles: trucks, cars, vans, convertibles, busses, airplanes, and so on. These different types of vehicles can be compared to
+Linux distributions. A bus is used to transport lots of people. A truck is used to transport a large number of goods across vast
+distances. An aircraft transports passengers or goods by air. Just as each vehicle serves its own purpose, different distributions
+are used for different reasons. Additionally, vehicles all have different components which distinguish them from each other.
+Aircrafts have control panels with buttons and knobs. Regular cars have four tires, but trucks can have more. 
+
+Similarly, different Linux distributions contain different preinstalled programs, user interfaces, and much more. A lot of this is
+based on what the Linux user needs, but some distros are also chosen based on preferrence- the same way a sports car might be chosen
+as a vehicle. The advantage of using Linux as an OS is that you can customize it. Distributions include the Linux kernel, utilities,
+a package manage system, and an installer. We learned earlier that Linux is open source, and anyone can contribute to adding to the
+source code. This is how new distributions are created. All distros are derived from another dstro, but there are a few that are 
+considered parent distributions. 
+
+-Red Hat is the parent of CentOS
+
+-Slackware is the parent of SUSE
+
+-Debian is the parent of Ubuntu and KALI LINUX
+
+
+In this section, we're going to cover a Linux distribution that's widely used in security and discuss KALI LINUX. KALI LINUX is a
+trademark of Offensive Security and is Debian derived. This open-source distro was made specifically with penetration testing and
+digital forensics in mid. There are many tools pre-installed into KALI LINUX.
+
+It's important to note that KALI LINUX should be used on a virtual machine. This prevents damage to your system in the event its
+tool are used improperly. An additional benefit is that using a virtual machine gives you the ability to revert to a previous state.
+As security professionals advance in their careers, some specialize in penetration testing.
+
+Penetration test
+
+A simulated attack that helps identify vulnerabilities in systems, networks, websites, applications, and processes. KALI LINUX has
+numerous tools that are useful during penetration testing. Let's look at a few examples:
+
+-Metasploit (to look for and exploit vulnerabilities in machines)
+
+-Burp Suite (another tool that helps to test for weaknesses in web applications)
+
+-John the Ripper (tool to guess passwords)
+
+As a security analyst, your work might involve digital forensics.
+
+Digital forensics
+
+The practice of collecting and analyzing data to determine wwhat has happened after an attack. For example, you might take an
+investigative look at data related to network activity.
+
+KALI LINUX is also a useful distribution for security professionals who are involved in digital forensic work. It has a large number
+of tools that can be used for this. As one example:
+
+-tcpdump (command-line packet analyzer, used to capture network traffic)
+
+-wirehshark (has GUI that can be used to analyze live and captured network traffic)
+
+-autopsy (forensic tool used to analze hard drives and smart phones)
+
+These are just a few tools included with KALI LINUX. This distribution has many tools used to conduct pen testing and digital 
+forensics. We've explored how KALI LINUX is an important distribution that's widely used in security, but there are other distros
+that security professionals use as well.
+
+Parrot
+
+Parrot is an open-source distribution that is commonly used for security. Similar to KALI LINUX, Parrot comes with pre-installed 
+tools related to penetration testing and digital forensics. Like both KALI LINUX and Ubuntu, it is based on Debian. 
+
+Parrot is also considered to be a user-friendly Linux distribution. This is because it has a GUI that many find easy to navigate.
+This is an addition to Parrot's CLI.
+
+Red Hat Enterprise Linux
+
+Red Hat Enterprise Linux is a subscription-based distribution of Linux built for enterprise use. Red Hat is not free, which is a 
+major difference from the previously mentioned distributions. Because it's built and supported for enterprise use, Red Hat also
+offers a dedicated support team for customers to call about issues.
+
+AlmaLinux
+
+AlmaLinux is a community-driven Linux distribution that was created as a stable replacement for CentOS. CentOS was an open-source
+distribution that is closely related to Red Hat, and its final stable release, CentOS 8, was in December 2021. CentOS used source
+code published by Red Hat to provide a similar platform. AlmaLinux is designed to be a drop-in replacement for CentOS 8. This 
+ensures that applications and configurations that worked on CentOS will continue to function on AlmaLinux.

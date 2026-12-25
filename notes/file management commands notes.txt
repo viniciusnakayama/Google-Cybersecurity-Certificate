@@ -1,0 +1,82 @@
+In a previous video, we discussed root directories and how other subdirectories branch off of the root directory. Let's think again
+about the file directory system as a tree. The subdirectories are the branches of the tree. They're all connected from the same root
+but can grow to make a complex tree.
+
+In this video, we'll create directories and files and learn how to modify them. When it comes to working with data in security,
+organization is key. If we know where information is located, it makes it easier to detect issues and keep information safe. In a
+previous video, we've already disucussed navigating between directories, but let's take a moment to examine directories more closely.
+It's possible you're familiar with the concept of folders for organizing information. In Linux, we have directories.
+
+Directories help organize files and subdirectories. For example, within a directory for reports, an analyst may need to create two
+subdirectories: one for drafts and one for final reports.
+
+Now that we know why we need directories, let's take a look at some essential Linux commands for managing directories and files.
+First, let's take a note of commands for creating and removing directories.
+
+mkdir
+
+Creates a new directory. You can either provide the new directory as the absolute file path, which starts from the root, or as a
+relative file path, which starts from the current directory. For example, if you want to create a new directory called network in
+your /home/v/logs directory, you can enter mkdir /home/v/logs/network to create this new directory. If you're already in the 
+/home/v/logs directory, you can also create this new directory by entering mkdir network.
+
+rmdir
+
+Removes, or deletes, a directory. A helpful feature of this command is its built-in warning that lets you know a directory is not
+empty. This saves you from accidentally deleting files.
+
+Next, you'll use other commands for creating and removing files.
+
+touch
+
+Creates a new file
+
+rm
+
+Removes, or deletes, a file. This command should be used carefully because it's not easy to recover files deleted with rm.
+
+And last, we have our commands for copying and moving files or directories.
+
+mv
+
+Moves a file or directory to a new location. The mv command can also be used to rename files. To reanema  file, pass the new name in
+as the second argument instead of the new location. For example, entering mv permissions.txt perm.txt renames the permissions.txt 
+file to perm.txt.
+
+nano text editor
+
+nano is a command-line file editor that is available by default in many Linux distributions. Many beginners find it easy to use, and
+it's widely used in security profession. You can perform multiple basic tasks in nano, such as creating new files and modfying
+file contents.
+
+To open an existing file in nano from the directory that contains it, enter nano followed by the file name. For example, entering
+nano permissions.txt from the/home/v/reports directory opens a new nano editing window with the permissions.txt file open for 
+editing. You can also provide the absolute file path to the file if you're not in the directory that contains it.
+
+You can also create a new file in nano by entering nano followed by a file name. For example, entering nano authorized_users.txt from
+the /home/v/reports directory creates the authorized_users.txt file within that directory and opens it in a new nano editing window.
+
+Since there isn't an auto saving feature in nano, and there will never be, it's important to save your work before exiting. To save
+a file in nano, use the keyboard shortcut ctrl + o. You'll be prompted to confirm the file name before saving. To exit out of nano,
+use the keyboard shortcut ctrl + x.
+
+Note: vim and emacs are also popular command-line text creators.
+
+Standard output direction
+
+In addition to the pipe (|), you can also use the right angle bracket (>) and double right angle bracket (>>) operators to
+redirect standard output. 
+
+When used with echo, the > and >> operators can be used to send the output of echo to a specified file rather than the screen. The
+difference between the two is that > overwrites the existing file, and >> adds your content to the end of the existing file 
+instead of overwriting it. The > operator should be used carefully, because it's not easy to recover overwritten files.
+
+When you're inside the directory containing permissions.txt file, entering echo "last updated date" >> permissions.txt adds the
+string "last updated date" to the file contents. Entering echo "time" > permissions.txt after this command overwrites the entire
+file contents of permissions.txt with the string "time".
+
+Note: Both the > and >> operators will create a new file if one doesn't already exist with your specified name.
+
+cp
+
+copies a file or directory into a new location.

@@ -1,0 +1,89 @@
+Previously, you learned about what operating systems are. Now, let's discuss how they work. It will discussed about what happens with
+an operating system, or OS, when someone uses a computer for a task. 
+
+Think about when someone drives a car. They push the gas pedal and the car moves forward. They don't need to pay attention to all
+the mechanics that allow the car to move. Just like a car can't work without it's engine, a computer can't work without its 
+operating system. The job of an OS is to help other computer programs run efficiently. The OS does this by taking care of all the
+messy details related to controlling the computer's hardware, so you don't have to.
+
+First, let's see what happens when you turn on the computer. When you press the power button, you're interacting with the hardware.
+This boots the computer and brings up the operating system. Booting the computer means that a special microchip called a BIOS is
+activated. On many computers after 2007, the chip was replaced by the UEFI. Both BIOS and UEFI contain booting instructions that
+are responsible for loading a special program called the bootloader. Then, the bootloader is responsible for starting the OS.
+Just like that, your computer is on.
+
+As a security analyst, understanding these processes can be helpful for you. Vulnerabilities can occur in something like a booting
+process. Often, the BIOS is not scanned by the antivirus software, so it can be vulnerable to malware infection.
+
+Now that you've learned how to boot the operating system, let's look at how you and all users communicate with the system to complete a task. The
+process starts with you, the user. And to complete tasks, you use applications on your computer.
+
+Application
+
+A program that performs a specific task.
+
+When you do this, the application sends your request to the operating system. From there, the operating system interprets this 
+request and directs it to the appropriate component of the computer's hardware. In the previous video, we learned that the hardware
+consists of all the physical components of the computer. The hardware will also send information back to the operating system. And
+in turn is sent back to the application.
+
+Let's give a simple overview of how this works when you want to use the computer calculator on your computer. You use your mouse to
+click on the calculator application on your computer. When you type in the number you want to calculate, the application communicates
+with the operating system. Your operating system then sends a calculation to the component of the hardware, the central processing
+unit, or CPU. Once the hardware does the work of determining the final number, it sends the answer back to your operating system. 
+Then, it can be displayed in your calculator application. 
+
+Understanding this process is helpful when investigating security events. Security analysts should be able to trace back through
+this process flow to analyze where a security event could have occurred.
+
+
+Booting the computer
+
+When you boot, or turn on, your computer, either a BIOS or UEFI microchip is activated. The Basic Input/Output System (BIOS) is a 
+microchip that contains loading instructions for the computer and is prevalent in older systems. The Unified Extensible Firmware
+Interface (UEFI) is a microchip that contains loading instructions for the computer and replaces the BIOS on more modern systems.
+
+UEFI replaced BIOS on modern PCS because it runs on 32-bit or 64-bit mode (instead of a 16-bit bottleneck), supports drives larger
+than 2TB via GPT partitioning, adds Secure Boot to block pre-boot malware, initializes hardware faster, and offers a graphical
+interface. Meaning it's not only better on capability to load the OS quicker, but safer and easier to use. Although BIOS still
+shows up for older hardware and OSes and secure boot might sometimes get in the way of unsigned kernels, custom drivers, or certain
+Linux setups until you enroll keys or adjust settings.
+
+The BIOS and UEFI chips both perform the same function for booting the computer. BIOS was the standard chip until 2007, when UEFI
+chips increased in use. Now, most new computers include a UEFI chip. UEFI provides enhanced security features.
+
+The BIOS or UEFI microchips contain a variety of loading instructions for the computer to follow. For example, one of the loading
+instructions is to verify the health of the computer's hardware. The last instruction from the BIOS or UEFI activates the bootloader.
+The bootloader is a software program that boots the operating system. Once the operating system has finished booting, your computer
+is ready for use.
+
+
+Completing a task
+
+As previously discussed, operating systems help us use computers more efficiently. Once a computer has gone through the booting
+process, completing a task on a computer is a four-part process.
+
+User
+
+The first part of the process is the user. The user initiates the process by having something they want to accomplish on the 
+computer. Right now, you're a user. You've initiated the notes application.
+
+Application
+
+The application is the software program that users interact with to complete a task. For example, if you want to calculate something,
+you would use the calculator application. If you want to write a report, you would use a word processing application. This is the
+second part of the process.
+
+Operating system
+
+The operating system receives the user's request from the application. It's the operating system's job to interpret the request and
+direct its flow. In order to complete the task, the oprating system sends it on to applicable components of the hardware.
+
+Hardware
+
+The hardware is where all the processing is done to complete the tasks initiated by the user. For example, when a user wants to 
+calculate a number, the CPU figures out the answer. As another example, when a user wants to save a file, another component of the
+hardware, the hard drive, handles this task.
+
+After the work is done by the hardware, it sends the output back through the operating system to the application so that it can 
+display the results to the user.

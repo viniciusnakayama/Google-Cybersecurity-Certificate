@@ -1,0 +1,44 @@
+Linux shell
+
+This part of the Linux architecture is where the action will happen for you as a security analyst. We introduced the shell with
+other components of the Linux OS earlier, but let's take a depper look at what the shell is and what it does.
+
+Shell
+
+The command-line interpreter. That means it helps you communicate with the operating system through the command line. Previously,
+we discussed a command-line interface. This is essentially the shell. The shell provides the command line interface for you to
+interact with the OS. To tell the OS what to do, you enter commands into this interface.
+
+Command
+
+An instruction telling the computer to do something. The shell communicates with the kernel to execute these commands. Earlier,
+we discussed how the operating system helps humans and computers speak with each other. The shell is part of the OS that allows
+you to do this. Think of this as a very helpful language interpreter between you and your system. Since you do not speak computer
+language or binary, you can't directly communicate with your system. This is where the shell comes in to help you. Your OS doesn't
+need the shell for most of its work, but it is an interface between you and what your system can offer. It allows you to perform
+math, run tests, and execute applications. More importantly, it allows you to combine these operations and connect applications
+to each other to perform complex and automated tasks. Just as there are many Linux distributions, there are many types of shells.
+We'll primarly focus on the Bash shell in this course.
+
+Types of shells
+
+The many different types of Linux shells include the following:
+
+-Bourne-Again Shell (Bash)
+
+-C Shell (csh)
+
+-Korn Shell (ksh)
+
+-Enhanced C shell (tcsh)
+
+-Z Shell (zsh)
+
+All linux shells use common Linux commands, but they can differ in other features. For example, ksh and bash use the dollar sign
+($) to indicate where users type in their commands. Other shells, such as zsh, use the percent sign (%) for this purpose.
+
+Bash
+
+Bash is the default shell in most Linux distributions. It's considered a user-friendly shell. You can use bash for basics Linux
+commands as well as larger projects. Bash is also the most popular shell in the cybersecurity profession. You'll use bash throughout
+this course as you learn and practice Linux commands.

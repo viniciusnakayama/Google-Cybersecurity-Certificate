@@ -1,0 +1,30 @@
+As a security analysyt, you'll work with server logs and you'll need to know how to navigate, manage and analyze files remotely
+without a graphical user interface. In addition you will also need to verify and configure users and group access and give 
+authorization and set file permissions.
+
+That means developing skills with the command line is essential for your work as a security analyst.
+
+When we learned about the Linux architecture, we learned that the shell is one of the main components of an operating system.
+We also learned that there are different shells. In this section we'll utilize the bash shell.
+
+Bash
+
+The default shell in most Linux distributions. For the most part, the key Linux commands that you'll be learning in this section
+are the same across shells.
+
+As we discussed in a previous section, communicating with your OS is like a conversation. You type in commands, and the OS responds
+with an answer to your command.
+
+Command
+
+Is an instruction telling the computer to do something.
+
+If we are going to use the echo command, for example, to output a specific string of texts, we need to specify what the string of
+text is. This is what arguments are for.
+
+Argument (Linux)
+
+Specific information needed by a command. An argument is specific information needed by a command. Some commands take multiple 
+arguments. Arguments can provide other types of information as well (other than strings, for example, integers when using the expr
+command). One thing that is really important in Linux is that all commands and arguments are case sensitive. This includes files
+and directory names. Keep that in mind as you learn more about how to use Linux in your day-to-day tasks as a security analyst.
