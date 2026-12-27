@@ -1,0 +1,62 @@
+Adding and deleting users
+
+This is related to the concept of authentication. Authentication is the process of a user proving that they are who they say they
+are in the system. Just like in a physical building, not all users should be allowed in. Not all users should get access to the
+system.
+
+But we also want to make sure everyone who should have access to the system has it. That's why we need to add users. New users
+can be new to the organization or new to a group. This could be related to a change in organizational structure or simply a directive
+from management to move someone. And also, when users leave the organization, they need to be deleted. They should no longer have
+access to any part of the system. Or if they simpled changed groups, they should be deleted from groups that they are no longer part
+of.
+
+Now that we've sorted out why it's important to add and delete users, let's discuss a diferent type of user, the root user.
+
+root user (or superuser)
+
+A user with elevated privileges to modify the system. Regular users have limitations, where the root does not. Individuals who need
+to perform specific tasks can be temporarily added as root users. Root users can create, modify, or delete any file and run any
+program. Only root users or accounts with root privileges can add new users.
+
+So you may be wondering how you become a superuser. Well, one way is logging in as the root users, but running commands as the root
+user is considered to be bad practice when using Linux. 
+
+Why is running commands as a root user potentially problematic?
+
+Problems with logging in as root:
+
+-Security risks (Malicious actors will try to breach the root account. Since it's the most powerful account, to stay safe, the root
+account should have logins disabled.) 
+
+-Irreversible mistakes (It's very easy to type the wrong command in the CLI, and if you're running as the root user, you run a higher
+risk of making an irreversible mistake, such as permanently deleting a directory).
+
+-Accountability (In a multi-user environment like Linux, there are many users. If a user is running as root, there is no way to 
+track who exactly ran a command).
+
+One solution to help solve these problems is sudo. 
+
+sudo
+
+Temporarily grants elevated permissions to specific users. This provides more of a controlled approach compared to root, which runs
+every command with root privileges. sudo solves lots of problems associated with running as root. sudo comes super-user-do and lets
+you execute commands as an elevated user without having to sign in and out of another account. Running sudo will prompt you to enter
+the password for the user you're currently logged in as. Not all users on a system can become a superuser. Users must be granted
+sudo access through a file called the sudoers file.
+
+Now that we'vew learned about sudo, let's learn how we can use it with another command to add users.
+
+useradd
+
+Adds a user to the system. Only root or users with sudo privileges can use a useradd command. Let's look at a specific example
+in which we need to add a user:
+
+We'll imagine a new representative is joining the sales department and will be given the username salesrep7. We're tasked with
+adding them to the system.
+
+userdel
+
+Deletes a user from the system. Similarly, we need root permissions that we'll access through sudo to the userdel.
+
+Let's go back to our example of the user we added. Let's imagine two months later, the sales representative that we just added to the
+system leaves the company. That user should no longer have access to the system.

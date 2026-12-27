@@ -1,0 +1,43 @@
+In the last video, you learned how to check permissions for a user. In this video, we're going to learn about changing permissions.
+
+When working as a security analyst, there may be many reasons to change permissions for a user. A user may have changed departments
+or been assigned to a different working group. A user might simply no longer be working on a project that requires certain
+permissions. 
+
+These changes are necessarily in order to protect system files from being accidentally or deliberately altered or deleted.
+
+Let's explore a related command that helps control this access. In this video, we'll kearn about chmod. 
+
+chmod
+
+Changes permissions on files and directories. The command chmod stands for change mode. There are two modes for changing permissions,
+but we'll focus on symbolic. The best way to learn about how chmod works is thorough an example. "=" can be used with chmod to 
+assign permissions exactly as specified. For example, the following command would set read permissions for login_sessions.txt for
+user, group, and other: chmod u=r, g=r, o=r login_sessions.txt
+
+chmod g+w, o-r access.txt
+
+Also, please keep in mind that, like many Linux commands, you don't have to memorize the information and can always find a reference.
+With chmod, you need to identify which file or directory you want to adjust permissions for. This is the final argument, in this 
+case, a file named: access.txt.
+
+The first argument, added directly after the chmod, indicates how to change permissions. Right now, this might seem hard to 
+interpret, but soon we'll understand why this is called symbolic mode. Previously, we learned about the three types of owners:
+user, group, and other. To identify these with chmod, we use u to represent the user, g to represent the group, and o to represent
+other. In this particular example, g indicates we will make some changes to group permissions, and o to permissions for other.
+These owner types are separated by a comma in this argument. But do we want to add or take away permissions? Well, for this, we use
+mathematical operators. So, the plus sign after g means we want to add permissions for group. The minus sign after o means we want
+to take them away from others. And the last question is: what kind of changes? 
+
+We've already learned that r represents read permissions, w represents write permissions, and x represents execute permissions. So
+in this case, the w indicates that we're adding write permissions to the group, and r indicates that we are taking away read 
+permissions from other.
+
+ls variations:
+
+ls-a: Displays hidden files. Hidden files start with a period (.) at the beggining.
+
+ls-l: Displays permissions to files and directories. Also displays other additional information, including owner name, group, file
+size, and the time of last modification.
+
+ls-la: Displays permissions to files and directories, includinh hidden files. This is a combination of the other two options.

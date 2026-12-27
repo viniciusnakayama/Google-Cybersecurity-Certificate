@@ -1,0 +1,23 @@
+One of the great things about Linux is that you can get help right through the command line. The first command that can help you
+in this way is: man.
+
+man
+
+displays information on other commands and how they work. The name of this command comes from the word manual
+
+whatis
+
+Displays a description of a command on a single line. Let's say you heard a co-worker mention a command like tail. You've never
+heard of this command before, but you can find out what it does. Simply use the command whatis tail, and learn that it outputs
+the last part of files.
+
+Sometimes we might not even know what command to look up. This where apropos can help.
+
+apropos
+
+Searches the manual page descriptions for a specified string. Let's say you have a task that requires you to change a password, but
+you're not quite sure how to do this. If we use the apropos command with the string password, this will display a large number of
+commands with that word. This helps somewhat, but it still may be difficult to find what we need.
+
+But we can filter by adding the -a option and an additional string. This option will return only the commands that contain both
+strings.
